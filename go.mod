@@ -4,9 +4,9 @@ go 1.27.3
 
 require (
 	github.com/google/go-github/v88 v88.0.0
-	github.com/google/go-github/v93 v93.0.0
+	github.com/google/go-github/v94 v94.0.0
 	github.com/sethvargo/go-githubactions v1.4.0
-	golang.org/x/oauth2 v0.37.0
+	golang.org/x/oauth2 v0.38.0
 	google.golang.org/api v0.310.0
 )
 
